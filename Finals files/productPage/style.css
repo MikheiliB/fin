@@ -1,0 +1,66 @@
+body{
+    background-color: blanchedalmond;
+}
+
+.admin {
+    display:grid;
+    place-items: center;
+}
+
+
+
+form{
+    border-radius: 10px;
+    padding: 20px;
+    background-color:coral;
+}
+
+input[type=text], textarea{
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+label{
+    font-size: 20px;
+    display: block;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color:crimson;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display:block;
+}
+
+input[type=submit]:hover {
+  background-color: rgb(179, 25, 56);
+}
+
+
+a {
+  width: 100%;
+  background-color:aquamarine;
+  color: black;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: rgb(95, 224, 181);
+}
+
+

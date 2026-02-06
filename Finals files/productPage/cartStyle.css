@@ -1,0 +1,68 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 600px;
+}
+
+.display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.admin-btn {
+    text-decoration: none;
+    color:black;
+}
+
+.cart-btn {
+    text-decoration: none;
+    margin-left: 50px;
+    color:black;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.product-card {
+    flex: 0 0 calc(25% - 15px); 
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+
+.prod-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.priceBrand {
+    font-weight: bold;
+}
+
+.remove-btn {
+  width:150px;
+  height: 50px;
+  background-color:crimson;
+  color: rgb(232, 251, 232);
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.remove-btn:hover {
+  background-color:rgb(197, 17, 53);
+  transform: scale(1.05);
+}
